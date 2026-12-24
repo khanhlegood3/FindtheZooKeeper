@@ -1,0 +1,8 @@
+{
+  "name": "Remix Find the Zoo Keeper",
+  "description": "Race the Gemini Decision model to spot the hidden pixel-art zoo keeper across four habitats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
